@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Крутой шмот — дизайнерская одежда</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Фоновые летающие штучки (декоративно) -->
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">Крутой <span>шмот</span></a>
+
+      <!-- чекбокс-хак для мобильного меню -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Открыть меню">☰</label>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О магазине</a>
+        <a href="payment.html">Оплата</a>
+        <a href="delivery.html">Доставка</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="cart-link" href="cart.html">Корзина <span class="cart-count">2</span></a>
+        <a class="btn btn--small btn--secondary" href="admin-login.html">Админ</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__inner fade-in">
+        <h1>Дизайнерская одежда для тех, кто не как все</h1>
+        <p>Ограниченные коллекции, честные цены, доставка по всей стране. Собери свой образ — остальное мы берём на себя.</p>
+        <div class="hero__actions">
+          <a class="btn" href="catalog.html">Перейти в каталог</a>
+          <a class="btn btn--secondary" href="about.html">О магазине</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАТЕГОРИИ -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2>Категории</h2>
+        <div class="cats">
+          <a class="cat-tile" href="category.html"><strong>Верхняя одежда</strong><span>Куртки и пальто</span></a>
+          <a class="cat-tile" href="category.html"><strong>Худи и свитшоты</strong><span>Тёплый стритвир</span></a>
+          <a class="cat-tile" href="category.html"><strong>Футболки</strong><span>Базовый гардероб</span></a>
+          <a class="cat-tile" href="category.html"><strong>Джинсы и брюки</strong><span>Плотный деним</span></a>
+          <a class="cat-tile" href="category.html"><strong>Аксессуары</strong><span>Шапки, сумки, очки</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОДБОРКА ТОВАРОВ -->
+    <section class="section">
+      <div class="container">
+        <h2>Новинки</h2>
+        <div class="grid">
+          <!-- карточка 1 -->
+          <article class="card fade-in">
+            <a href="product.html" class="card__media">Фото</a>
+            <div class="card__body">
+              <span class="card__cat">Худи</span>
+              <h3 class="card__title"><a href="product.html">Худи Oversize Sky</a></h3>
+              <span class="card__price">4 990 ₽</span>
+            </div>
+          </article>
+          <!-- карточка 2 -->
+          <article class="card fade-in">
+            <a href="product.html" class="card__media">Фото</a>
+            <div class="card__body">
+              <span class="card__cat">Куртки</span>
+              <h3 class="card__title"><a href="product.html">Куртка Aero Blue</a></h3>
+              <span class="card__price">12 900 ₽</span>
+            </div>
+          </article>
+          <!-- карточка 3 -->
+          <article class="card fade-in">
+            <a href="product.html" class="card__media">Фото</a>
+            <div class="card__body">
+              <span class="card__cat">Футболки</span>
+              <h3 class="card__title"><a href="product.html">Футболка Clean White</a></h3>
+              <span class="card__price">2 490 ₽</span>
+            </div>
+          </article>
+          <!-- карточка 4 -->
+          <article class="card fade-in">
+            <a href="product.html" class="card__media">Фото</a>
+            <div class="card__body">
+              <span class="card__cat">Джинсы</span>
+              <h3 class="card__title"><a href="product.html">Джинсы Straight Ice</a></h3>
+              <span class="card__price">6 490 ₽</span>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top:32px;">
+          <a class="btn btn--secondary" href="catalog.html">Смотреть весь каталог</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>Крутой шмот</h3>
+          <p style="color:var(--c-text-muted); margin:0;">Дизайнерская одежда малых партий. Учебный проект.</p>
+        </div>
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О магазине</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Документы</h3>
+          <ul>
+            <li><a href="payment.html">Условия оплаты</a></li>
+            <li><a href="delivery.html">Условия доставки</a></li>
+            <li><a href="privacy.html">Конфиденциальность</a></li>
+            <li><a href="personal-data.html">Обработка ПД</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 «Крутой шмот». Демонстрационный проект, реальные персональные данные не собираются.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
