@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — Крутой шмот</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo-white">Крутой</span> <span class="logo-red">шмот</span></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Открыть меню">☰</label>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" aria-current="page">Каталог</a>
+        <a href="about.html">О магазине</a>
+        <a href="payment.html">Оплата</a>
+        <a href="delivery.html">Доставка</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="login.html" class="login-mobile">Войти в аккаунт</a>
+      </nav>
+      <div class="header__actions">
+        <a class="cart-link" href="cart.html">Корзина <span class="cart-count">2</span></a>
+        <a class="btn btn--small btn--secondary" href="login.html">Войти</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom: 0;">
+      <div class="container">
+        <h1>Каталог</h1>
+        <p style="color: var(--c-text-muted); margin-bottom: 32px;">Все товары магазина. Используй фильтры, чтобы найти своё.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container catalog-layout">
+        <aside class="filters">
+          <h2 style="font-size: 1.5rem; margin-bottom: 16px;">Фильтры</h2>
+          <div class="filter-group">
+            <h3>Категория</h3>
+            <label class="filter-label">
+              <input type="radio" name="category" checked> Все категории
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="category"> Верхняя одежда
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="category"> Худи и свитшоты
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="category"> Футболки
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="category"> Джинсы и брюки
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="category"> Обувь
+            </label>
+          </div>
+          <div class="filter-group">
+            <h3>Цена (₽)</h3>
+            <div class="price-inputs">
+              <input type="number" placeholder="От 1000" min="0">
+              <span>—</span>
+              <input type="number" placeholder="До 20000" min="0">
+            </div>
+          </div>
+          <button class="btn btn--block" style="margin-top: 10px;">Применить</button>
+        </aside>
+
+        <div>
+          <div class="catalog-top-panel">
+            <span style="color: var(--c-text-muted);">Найдено: 25 товаров</span>
+            <select class="sort-select">
+              <option>По популярности</option>
+              <option>Сначала дешевле</option>
+              <option>Сначала дороже</option>
+              <option>Новинки</option>
+            </select>
+          </div>
+
+          <div class="grid">
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">01</a>
+              <div class="card__body">
+                <span class="card__cat">Худи</span>
+                <h3 class="card__title"><a href="product.html">Худи Oversize Sky</a></h3>
+                <span class="card__price">4 990 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">02</a>
+              <div class="card__body">
+                <span class="card__cat">Куртки</span>
+                <h3 class="card__title"><a href="product.html">Куртка Aero Blue</a></h3>
+                <span class="card__price">12 900 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">03</a>
+              <div class="card__body">
+                <span class="card__cat">Футболки</span>
+                <h3 class="card__title"><a href="product.html">Футболка Clean White</a></h3>
+                <span class="card__price">2 490 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">04</a>
+              <div class="card__body">
+                <span class="card__cat">Джинсы</span>
+                <h3 class="card__title"><a href="product.html">Джинсы Straight Ice</a></h3>
+                <span class="card__price">6 490 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">05</a>
+              <div class="card__body">
+                <span class="card__cat">Обувь</span>
+                <h3 class="card__title"><a href="product.html">Кроссовки Dark Void</a></h3>
+                <span class="card__price">14 500 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">06</a>
+              <div class="card__body">
+                <span class="card__cat">Аксессуары</span>
+                <h3 class="card__title"><a href="product.html">Шапка Tech Noir</a></h3>
+                <span class="card__price">1 900 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">07</a>
+              <div class="card__body">
+                <span class="card__cat">Рубашки</span>
+                <h3 class="card__title"><a href="product.html">Рубашка Shadow</a></h3>
+                <span class="card__price">5 900 ₽</span>
+              </div>
+            </article>
+            <article class="card fade-in">
+              <a href="product.html" class="card__media">08</a>
+              <div class="card__body">
+                <span class="card__cat">Сумки</span>
+                <h3 class="card__title"><a href="product.html">Сумка Crossbody</a></h3>
+                <span class="card__price">3 800 ₽</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="pagination">
+            <a href="#" class="is-disabled">Назад</a>
+            <a href="#" class="is-active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">...</a>
+            <a href="#">Вперед</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>Крутой шмот</h3>
+          <p style="color:var(--c-text-muted); margin:0;">Дизайнерская одежда малых партий. Учебный проект.</p>
+        </div>
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О магазине</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Документы</h3>
+          <ul>
+            <li><a href="payment.html">Условия оплаты</a></li>
+            <li><a href="delivery.html">Условия доставки</a></li>
+            <li><a href="privacy.html">Конфиденциальность</a></li>
+            <li><a href="personal-data.html">Обработка ПД</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 «Крутой шмот». Демонстрационный проект, реальные персональные данные не собираются.</div>
+    </div>
+  </footer>
+</body>
+</html>

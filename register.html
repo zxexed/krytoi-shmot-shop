@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация — Крутой шмот</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="admin-auth">
+    <div class="auth-box">
+      <h1>Регистрация</h1>
+      <p>Создайте аккаунт, чтобы отслеживать заказы и сохранять избранное.</p>
+      
+      <form action="login.html" method="POST" class="auth-form">
+        <div class="form-group">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" placeholder="Иван Иванов" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="example@mail.ru" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" placeholder="••••••" required>
+        </div>
+        <div class="form-group">
+          <label for="password-confirm">Повторите пароль</label>
+          <input type="password" id="password-confirm" placeholder="••••••" required>
+        </div>
+        
+        <div style="margin-top: 16px; font-size: 0.85rem;">
+          <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer; color: var(--c-text-muted);">
+            <input type="checkbox" class="custom-checkbox" style="margin-top: 3px;" required> 
+            <span>Я согласен с <a href="personal-data.html" style="color: var(--c-primary);">обработкой персональных данных</a></span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn--block" style="margin-top: 24px;">Зарегистрироваться</button>
+      </form>
+      
+      <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--c-border); font-size: 0.9rem; color: var(--c-text-muted);">
+        Уже есть аккаунт? <a href="login.html" style="color: var(--c-primary);">Войти</a>
+      </div>
+      
+      <a href="index.html" class="auth-back">← Вернуться на сайт</a>
+    </div>
+  </main>
+</body>
+</html>

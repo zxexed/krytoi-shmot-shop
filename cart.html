@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — Крутой шмот</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo-white">Крутой</span> <span class="logo-red">шмот</span></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Открыть меню">☰</label>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О магазине</a>
+        <a href="payment.html">Оплата</a>
+        <a href="delivery.html">Доставка</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="login.html" class="login-mobile">Войти в аккаунт</a>
+      </nav>
+      <div class="header__actions">
+        <a class="cart-link" href="cart.html">Корзина <span class="cart-count">2</span></a>
+        <a class="btn btn--small btn--secondary" href="login.html">Войти</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Корзина</h1>
+        
+        <div class="cart-layout">
+          <div class="cart-items">
+            <div class="cart-item">
+              <div class="cart-item__media">01</div>
+              <div class="cart-item__info">
+                <h3>Худи Oversize Sky</h3>
+                <span class="cart-item__meta">Размер: M</span>
+                <span class="cart-item__price">4 990 ₽</span>
+              </div>
+              <div class="cart-item__actions">
+                <div class="qty">
+                  <button type="button" aria-label="Уменьшить">-</button>
+                  <input type="number" value="1" min="1" readonly>
+                  <button type="button" aria-label="Увеличить">+</button>
+                </div>
+                <button class="cart-item__remove" aria-label="Удалить">Удалить</button>
+              </div>
+            </div>
+
+            <div class="cart-item">
+              <div class="cart-item__media">03</div>
+              <div class="cart-item__info">
+                <h3>Футболка Clean White</h3>
+                <span class="cart-item__meta">Размер: L</span>
+                <span class="cart-item__price">2 490 ₽</span>
+              </div>
+              <div class="cart-item__actions">
+                <div class="qty">
+                  <button type="button" aria-label="Уменьшить">-</button>
+                  <input type="number" value="1" min="1" readonly>
+                  <button type="button" aria-label="Увеличить">+</button>
+                </div>
+                <button class="cart-item__remove" aria-label="Удалить">Удалить</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="cart-summary">
+            <h2>Итого</h2>
+            <div class="summary-row">
+              <span>Товары (2)</span>
+              <span>7 480 ₽</span>
+            </div>
+            <div class="summary-row">
+              <span>Доставка</span>
+              <span>Рассчитывается при оформлении</span>
+            </div>
+            <div class="summary-total">
+              <span>К оплате</span>
+              <span>7 480 ₽</span>
+            </div>
+            <a href="checkout.html" class="btn btn--block" style="margin-top: 24px;">Оформить заказ</a>
+            <a href="catalog.html" class="btn btn--secondary btn--block" style="margin-top: 12px;">Продолжить покупки</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>Крутой шмот</h3>
+          <p style="color:var(--c-text-muted); margin:0;">Дизайнерская одежда малых партий. Учебный проект.</p>
+        </div>
+        <div>
+          <h3>Магазин</h3>
+          <ul>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О магазине</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Документы</h3>
+          <ul>
+            <li><a href="payment.html">Условия оплаты</a></li>
+            <li><a href="delivery.html">Условия доставки</a></li>
+            <li><a href="privacy.html">Конфиденциальность</a></li>
+            <li><a href="personal-data.html">Обработка ПД</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 «Крутой шмот». Демонстрационный проект, реальные персональные данные не собираются.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Панель управления — Крутой шмот</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo-white">Крутой</span> <span class="logo-red">шмот</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="admin.html" aria-current="page">Товары</a>
+        <a href="admin.html">Заказы</a>
+        <a href="login.html" class="login-mobile">Войти в аккаунт</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--small btn--secondary" href="index.html">Выйти</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="admin-header-panel">
+        <h1>Управление товарами</h1>
+        <button class="btn btn--small">Добавить товар</button>
+      </div>
+
+      <div class="admin-table-wrapper">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Название</th>
+              <th>Категория</th>
+              <th>Цена</th>
+              <th>Действия</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Худи Oversize Sky</td>
+              <td>Худи</td>
+              <td>4 990 ₽</td>
+              <td>
+                <button class="table-btn">Изменить</button>
+                <button class="table-btn table-btn--danger">Удалить</button>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Куртка Aero Blue</td>
+              <td>Куртки</td>
+              <td>12 900 ₽</td>
+              <td>
+                <button class="table-btn">Изменить</button>
+                <button class="table-btn table-btn--danger">Удалить</button>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Футболка Clean White</td>
+              <td>Футболки</td>
+              <td>2 490 ₽</td>
+              <td>
+                <button class="table-btn">Изменить</button>
+                <button class="table-btn table-btn--danger">Удалить</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="admin-header-panel" style="margin-top: 64px;">
+        <h1>Последние заказы</h1>
+      </div>
+
+      <div class="admin-table-wrapper">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Заказ</th>
+              <th>Клиент</th>
+              <th>Сумма</th>
+              <th>Статус</th>
+              <th>Действия</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#1024</td>
+              <td>Иван (Самовывоз)</td>
+              <td>7 480 ₽</td>
+              <td><span class="badge badge-new">Новый</span></td>
+              <td>
+                <button class="table-btn">Обработать</button>
+              </td>
+            </tr>
+            <tr>
+              <td>#1023</td>
+              <td>Анна (Доставка)</td>
+              <td>12 900 ₽</td>
+              <td><span class="badge badge-done">Обработан</span></td>
+              <td>
+                <button class="table-btn" disabled style="opacity: 0.5; cursor: not-allowed;">Обработан</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
