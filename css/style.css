@@ -1781,3 +1781,60 @@ html, body {
     padding-inline: 8px !important;
   }
 }
+@media (max-width: 400px) {
+  .filters {
+    padding: 16px;
+  }
+
+  .price-inputs {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  
+  .price-inputs span {
+    display: none;
+  }
+
+  .price-inputs input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .catalog-top-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .sort-select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 900px) {
+  .catalog-layout {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+  }
+
+  .filters {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    position: static !important;
+    margin-bottom: 24px !important;
+    padding: 16px !important;
+  }
+
+  .filter-group,
+  .price-inputs,
+  .price-inputs input {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
