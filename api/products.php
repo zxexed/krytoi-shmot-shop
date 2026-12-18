@@ -2,51 +2,54 @@
 require 'db.php';
 header('Content-Type: application/json; charset=utf-8');
 
-// Получаем параметры из URL (если их нет, ставим значения по умолчанию)
 $page = isset($_GET['page']) ? (int)$_GET['page'] : 1;
-$limit = 10; // По ТЗ не более 10 записей на страницу
+$limit = 10;
 $offset = ($page - 1) * $limit;
 
-// Условия для WHERE
 $where = [];
 $params = [];
 
-if (isset($_GET['category']) && !empty($_GET['category'])) {
+if (!empty($_GET['category'])) {
     $where[] = "category_id = ?";
     $params[] = $_GET['category'];
 }
-
-if (isset($_GET['min_price']) && !empty($_GET['min_price'])) {
+if (!empty($_GET['min_price'])) {
     $where[] = "price >= ?";
     $params[] = $_GET['min_price'];
 }
-
-if (isset($_GET['max_price']) && !empty($_GET['max_price'])) {
+if (!empty($_GET['max_price'])) {
     $where[] = "price <= ?";
     $params[] = $_GET['max_price'];
 }
+if (!empty($_GET['search'])) {
+    $where[] = "(name LIKE ? OR description LIKE ?)";
+    $search = '%' . $_GET['search'] . '%';
+    $params[] = $search;
+    $params[] = $search;
+}
 
-// Собираем SQL-запрос
+// Сортировка
+$sort = $_GET['sort'] ?? '';
+$orderBy = "ORDER BY id ASC";
+if ($sort === 'price_asc') $orderBy = "ORDER BY price ASC";
+if ($sort === 'price_desc') $orderBy = "ORDER BY price DESC";
+if ($sort === 'new') $orderBy = "ORDER BY id DESC";
+
 $sql = "SELECT * FROM products";
 if (count($where) > 0) {
     $sql .= " WHERE " . implode(" AND ", $where);
 }
 
-// Сначала считаем общее количество записей (для пагинации)
 $countSql = str_replace("SELECT *", "SELECT COUNT(*)", $sql);
 $stmt = $pdo->prepare($countSql);
 $stmt->execute($params);
 $total = $stmt->fetchColumn();
 
-// Добавляем LIMIT и OFFSET
-$sql .= " ORDER BY id ASC LIMIT $limit OFFSET $offset";
-
-// Получаем сами товары
+$sql .= " $orderBy LIMIT $limit OFFSET $offset";
 $stmt = $pdo->prepare($sql);
 $stmt->execute($params);
 $products = $stmt->fetchAll();
 
-// Отдаем результат с информацией о пагинации
 echo json_encode([
     'page' => $page,
     'limit' => $limit,

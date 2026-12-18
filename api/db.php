@@ -1,15 +1,12 @@
 <?php
-$host = 'localhost';
-$dbname = 'krytoi_shmot';
-$user = 'root';
-$pass = 'Hyperx338'; // <-- ВПИШИ СВОЙ ПАРОЛЬ ОТ MYSQL
-
+require __DIR__ . "/db.local.php";
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $pass);
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-     echo "ЖОПАААА!!!!!!!!!!"; 
 } catch (PDOException $e) {
-    die("Ошибка подключения: " . $e->getMessage());
+    http_response_code(500);
+    echo json_encode(['success' => false, 'message' => 'Ошибка подключения к базе данных']);
+    exit;
 }
 ?>
