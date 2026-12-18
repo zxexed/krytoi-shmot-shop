@@ -1,0 +1,271 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Худи и свитшоты",
+      "slug": "hoodies"
+    },
+    {
+      "id": 2,
+      "name": "Куртки",
+      "slug": "jackets"
+    },
+    {
+      "id": 3,
+      "name": "Футболки",
+      "slug": "tshirts"
+    },
+    {
+      "id": 4,
+      "name": "Джинсы и брюки",
+      "slug": "jeans"
+    },
+    {
+      "id": 5,
+      "name": "Обувь",
+      "slug": "shoes"
+    },
+    {
+      "id": 6,
+      "name": "Аксессуары",
+      "slug": "accessories"
+    },
+    {
+      "id": 7,
+      "name": "Рубашки",
+      "slug": "shirts"
+    },
+    {
+      "id": 8,
+      "name": "Сумки",
+      "slug": "bags"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Худи Oversize Sky",
+      "description": "Базовое худи свободного кроя из плотного хлопка.",
+      "price": "4990.00",
+      "image": "01",
+      "category_id": 1,
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "name": "Куртка Aero Blue",
+      "description": "Технологичная куртка с мембраной.",
+      "price": "12900.00",
+      "image": "02",
+      "category_id": 2,
+      "stock": 10
+    },
+    {
+      "id": 3,
+      "name": "Футболка Clean White",
+      "description": "Базовая футболка из хлопка.",
+      "price": "2490.00",
+      "image": "03",
+      "category_id": 3,
+      "stock": 10
+    },
+    {
+      "id": 4,
+      "name": "Джинсы Straight Ice",
+      "description": "Прямые джинсы из плотного денима.",
+      "price": "6490.00",
+      "image": "04",
+      "category_id": 4,
+      "stock": 10
+    },
+    {
+      "id": 5,
+      "name": "Кроссовки Dark Void",
+      "description": "Кроссовки на массивной подошве.",
+      "price": "14500.00",
+      "image": "05",
+      "category_id": 5,
+      "stock": 10
+    },
+    {
+      "id": 6,
+      "name": "Шапка Tech Noir",
+      "description": "Теплая шапка с вышивкой.",
+      "price": "1900.00",
+      "image": "06",
+      "category_id": 6,
+      "stock": 10
+    },
+    {
+      "id": 7,
+      "name": "Рубашка Shadow",
+      "description": "Рубашка оверсайз с потертостями.",
+      "price": "5900.00",
+      "image": "07",
+      "category_id": 7,
+      "stock": 10
+    },
+    {
+      "id": 8,
+      "name": "Сумка Crossbody",
+      "description": "Поясная сумка на каждый день.",
+      "price": "3800.00",
+      "image": "08",
+      "category_id": 8,
+      "stock": 10
+    },
+    {
+      "id": 11,
+      "name": "Худи Black Ash",
+      "description": "Худи с объемным капюшоном.",
+      "price": "6290.00",
+      "image": "09",
+      "category_id": 1,
+      "stock": 10
+    },
+    {
+      "id": 12,
+      "name": "Худи Red Signal",
+      "description": "Худи с контрастным принтом.",
+      "price": "5590.00",
+      "image": "10",
+      "category_id": 1,
+      "stock": 10
+    },
+    {
+      "id": 13,
+      "name": "Свитшот Grey Static",
+      "description": "Свитшот свободного кроя.",
+      "price": "4590.00",
+      "image": "11",
+      "category_id": 1,
+      "stock": 10
+    },
+    {
+      "id": 14,
+      "name": "Куртка Midnight",
+      "description": "Черная куртка с высоким воротником.",
+      "price": "15900.00",
+      "image": "12",
+      "category_id": 2,
+      "stock": 10
+    },
+    {
+      "id": 15,
+      "name": "Бомбер Phantom",
+      "description": "Бомбер с объемными рукавами.",
+      "price": "11990.00",
+      "image": "13",
+      "category_id": 2,
+      "stock": 10
+    },
+    {
+      "id": 16,
+      "name": "Футболка Blackout",
+      "description": "Футболка с графическим принтом.",
+      "price": "2990.00",
+      "image": "14",
+      "category_id": 3,
+      "stock": 10
+    },
+    {
+      "id": 17,
+      "name": "Футболка Broken Line",
+      "description": "Футболка с асимметричной графикой.",
+      "price": "3490.00",
+      "image": "15",
+      "category_id": 3,
+      "stock": 10
+    },
+    {
+      "id": 18,
+      "name": "Брюки Cargo Night",
+      "description": "Брюки с накладными карманами.",
+      "price": "7990.00",
+      "image": "16",
+      "category_id": 4,
+      "stock": 0
+    },
+    {
+      "id": 19,
+      "name": "Джинсы Washed Coal",
+      "description": "Джинсы с эффектом выцветания.",
+      "price": "6990.00",
+      "image": "17",
+      "category_id": 4,
+      "stock": 10
+    },
+    {
+      "id": 20,
+      "name": "Ботинки Concrete",
+      "description": "Ботинки на высокой подошве.",
+      "price": "16900.00",
+      "image": "18",
+      "category_id": 5,
+      "stock": 10
+    },
+    {
+      "id": 21,
+      "name": "Кроссовки Eclipse",
+      "description": "Черные кроссовки.",
+      "price": "12990.00",
+      "image": "19",
+      "category_id": 5,
+      "stock": 10
+    },
+    {
+      "id": 22,
+      "name": "Ремень Steel",
+      "description": "Ремень с металлической пряжкой.",
+      "price": "2490.00",
+      "image": "20",
+      "category_id": 6,
+      "stock": 10
+    },
+    {
+      "id": 23,
+      "name": "Кепка Unseen",
+      "description": "Черная кепка с вышивкой.",
+      "price": "1990.00",
+      "image": "21",
+      "category_id": 6,
+      "stock": 10
+    },
+    {
+      "id": 24,
+      "name": "Рубашка Noise",
+      "description": "Рубашка с длинными рукавами.",
+      "price": "6490.00",
+      "image": "22",
+      "category_id": 7,
+      "stock": 10
+    },
+    {
+      "id": 25,
+      "name": "Рубашка After Dark",
+      "description": "Плотная рубашка свободного кроя.",
+      "price": "7490.00",
+      "image": "23",
+      "category_id": 7,
+      "stock": 10
+    },
+    {
+      "id": 26,
+      "name": "Сумка Urban Fold",
+      "description": "Сумка с регулируемым ремнем.",
+      "price": "4990.00",
+      "image": "24",
+      "category_id": 8,
+      "stock": 0
+    },
+    {
+      "id": 27,
+      "name": "Шоппер Black Canvas",
+      "description": "Тканевый шоппер.",
+      "price": "2790.00",
+      "image": "25",
+      "category_id": 8,
+      "stock": 10
+    }
+  ]
+}

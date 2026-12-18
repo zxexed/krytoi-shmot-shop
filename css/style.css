@@ -1838,3 +1838,32 @@ html, body {
     box-sizing: border-box !important;
   }
 }
+
+/* Неделя 3: клавиатурное управление и режим уменьшенного движения */
+.menu-toggle {
+  display: block;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.menu-toggle:focus-visible + .menu-btn {
+  outline: 2px solid var(--c-primary);
+  outline-offset: 4px;
+}
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--c-primary);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .fade-in { opacity: 1 !important; transform: none !important; }
+  .bg-particles { display: none !important; }
+  .marquee-content { transform: none !important; white-space: normal; flex-wrap: wrap; }
+  .marquee-content .cat-tile:nth-child(n+9) { display:none !important; }
+}

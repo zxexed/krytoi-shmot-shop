@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет — Крутой шмот</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/demo-store.js"></script>
+  <script defer src="js/account.js"></script>
+</head>
+<body class="admin-body">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo-white">Крутой</span> <span class="logo-red">шмот</span></a>
+      
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Открыть меню">☰</label>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="catalog.html">Каталог</a>
+        <a href="account.html" aria-current="page">Мои заказы</a>
+        <a href="login.html" class="login-mobile" data-logout>Выйти</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--small btn--secondary" href="login.html" data-logout>Выйти</a>
+      </div>
+    </div>
+  </header>
+
+    <main class="section" id="account-panel" hidden style="display:none"><div class="container">
+<h1>Личный кабинет</h1><p id="account-name"></p><h2>Мои заказы</h2><p id="account-message" role="status"></p>
+<div class="admin-table-wrapper"><table class="admin-table"><thead><tr><th>Заказ</th><th>Товары</th><th>Сумма</th><th>Статус</th></tr></thead><tbody id="my-order-list"></tbody></table></div>
+<a class="btn" href="catalog.html" style="margin-top:24px">В каталог</a></div></main>
+</body>
+</html>

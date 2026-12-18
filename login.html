@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Вход в аккаунт — Крутой шмот</title>
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/demo-store.js"></script>
+  <script defer src="js/account.js"></script>
 </head>
 <body class="admin-body">
   <div class="bg-particles" aria-hidden="true">
@@ -17,7 +19,9 @@
       <h1>Вход</h1>
       <p>Войдите в свой аккаунт «Крутой шмот»</p>
       
-      <form action="admin.html" method="POST" class="auth-form">
+      <p>Только учебный режим. Покупатель: demo@example.test / demo1234. Администратор: admin / demo-admin.</p>
+      <p id="auth-message" role="status"></p>
+      <form id="login-form" class="auth-form">
         <div class="form-group">
           <label for="login">Логин или E-mail</label>
           <input type="text" id="login" placeholder="Ваш e-mail или логин" required>
@@ -27,14 +31,6 @@
           <input type="password" id="password" placeholder="••••••" required>
         </div>
         
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; font-size: 0.85rem;">
-          <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--c-text-muted);">
-            <input type="checkbox" class="custom-checkbox"> 
-            <span>Запомнить меня</span>
-          </label>
-          <a href="#" style="color: var(--c-text-muted);">Забыли пароль?</a>
-        </div>
-
         <button type="submit" class="btn btn--block" style="margin-top: 24px;">Войти</button>
       </form>
 

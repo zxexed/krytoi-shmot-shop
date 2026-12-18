@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Худи Oversize Sky — Крутой шмот</title>
+  <title>Товар — Крутой шмот</title>
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/demo-store.js"></script>
+
+  <script defer src="js/shop.js?v=header1"></script>
 </head>
 <body>
   <div class="bg-particles" aria-hidden="true">
@@ -24,107 +27,45 @@
         <a href="payment.html">Оплата</a>
         <a href="delivery.html">Доставка</a>
         <a href="contacts.html">Контакты</a>
-        <a href="login.html" class="login-mobile">Войти в аккаунт</a>
+        <a href="login.html" class="login-mobile" data-account-link>Войти в аккаунт</a>
       </nav>
       <div class="header__actions">
-        <a class="cart-link" href="cart.html">Корзина <span class="cart-count">2</span></a>
-        <a class="btn btn--small btn--secondary" href="login.html">Войти</a>
+        <a class="cart-link" href="cart.html">Корзина <span class="cart-count">0</span></a>
+        <a class="btn btn--small btn--secondary" href="login.html" data-account-link>Войти</a>
       </div>
     </div>
   </header>
 
-  <main>
+    <main>
     <section class="section">
       <div class="container">
         <div class="breadcrumbs">
-          <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / <span>Худи Oversize Sky</span>
+          <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / <span id="product-crumb">Товар</span>
         </div>
-
-        <div class="product-layout">
+        <p id="product-message" role="status">Загрузка товара…</p>
+        <div class="product-layout" id="product-layout" hidden style="display:none">
           <div class="product-image">
-            <div class="product-placeholder">01</div>
+            <div class="product-placeholder" id="product-image">Фото</div>
           </div>
-
           <div class="product-info">
-            <span class="card__cat">Худи и свитшоты</span>
-            <h1>Худи Oversize Sky</h1>
-            <div class="product-price">4 990 ₽</div>
-            
-            <p class="product-desc">
-              Базовое худи свободного кроя из плотного хлопка. Идеально держит форму, не теряет цвет после стирки. Мрачный дизайн с контрастной вышивкой на груди. 
-            </p>
-
-            <div class="product-sizes">
-              <h3>Размер</h3>
-              <div class="size-options">
-                <label class="size-label">
-                  <input type="radio" name="size" value="S">
-                  <span>S</span>
-                </label>
-                <label class="size-label">
-                  <input type="radio" name="size" value="M" checked>
-                  <span>M</span>
-                </label>
-                <label class="size-label">
-                  <input type="radio" name="size" value="L">
-                  <span>L</span>
-                </label>
-                <label class="size-label">
-                  <input type="radio" name="size" value="XL">
-                  <span>XL</span>
-                </label>
-              </div>
-            </div>
-
-            <button class="btn btn--block" style="margin-top: 24px;">Добавить в корзину</button>
-
+            <span class="card__cat" id="product-category"></span>
+            <h1 id="product-name"></h1>
+            <div class="product-price" id="product-price"></div>
+            <p class="product-desc" id="product-description"></p>
+            <p id="product-stock"></p>
+            <button type="button" class="btn btn--block" id="add-to-cart" style="margin-top:24px" disabled>Добавить в корзину</button>
             <div class="product-meta">
-              <p><strong>Артикул:</strong> 01-SKY</p>
-              <p><strong>Состав:</strong> 100% хлопок</p>
-              <p><strong>Доставка:</strong> 2-5 дней</p>
+              <p><strong>Артикул:</strong> <span id="product-id"></span></p>
+              <a href="cart.html">Перейти в корзину</a>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    <section class="section section--alt">
+    <section class="section section--alt" id="related-section" hidden>
       <div class="container">
         <h2>Вам может понравиться</h2>
-        <div class="grid">
-          <article class="card fade-in">
-            <a href="product.html" class="card__media">02</a>
-            <div class="card__body">
-              <span class="card__cat">Куртки</span>
-              <h3 class="card__title"><a href="product.html">Куртка Aero Blue</a></h3>
-              <span class="card__price">12 900 ₽</span>
-            </div>
-          </article>
-          <article class="card fade-in">
-            <a href="product.html" class="card__media">03</a>
-            <div class="card__body">
-              <span class="card__cat">Футболки</span>
-              <h3 class="card__title"><a href="product.html">Футболка Clean White</a></h3>
-              <span class="card__price">2 490 ₽</span>
-            </div>
-          </article>
-          <article class="card fade-in">
-            <a href="product.html" class="card__media">04</a>
-            <div class="card__body">
-              <span class="card__cat">Джинсы</span>
-              <h3 class="card__title"><a href="product.html">Джинсы Straight Ice</a></h3>
-              <span class="card__price">6 490 ₽</span>
-            </div>
-          </article>
-          <article class="card fade-in">
-            <a href="product.html" class="card__media">05</a>
-            <div class="card__body">
-              <span class="card__cat">Обувь</span>
-              <h3 class="card__title"><a href="product.html">Кроссовки Dark Void</a></h3>
-              <span class="card__price">14 500 ₽</span>
-            </div>
-          </article>
-        </div>
+        <div class="grid" id="related-products"></div>
       </div>
     </section>
   </main>
